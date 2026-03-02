@@ -1,0 +1,10 @@
+App.tsx: Funciona como el punto de entrada principal de la aplicación. 
+Integra el proveedor de Redux y el contenedor de navegación, permitiendo la gestión del estado global y el control del flujo entre pantallas.
+
+Módulo de Navegación: Implementa la estructura de navegación mediante un stack, definiendo las rutas y la transición entre las diferentes vistas de la aplicación.
+
+Gestión de Estado (Redux): Centraliza el manejo del estado global, controlando información relevante como la sesión del usuario y los datos obtenidos desde el servicio API.
+
+Pantallas: Las pantallas Login, Products y Detail, las cuales permiten la autenticación del usuario, la visualización del catálogo y el detalle individual de cada producto, respectivamente.
+
+Consumo de Servicios REST: La aplicación realiza solicitudes HTTP para la obtención de datos dinámicos, los cuales son procesados y mostrados de forma reactiva en la interfaz.
